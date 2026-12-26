@@ -1,7 +1,7 @@
 #!/usr/bin/env python3 
 
 from pwn import * 
-context.binary = elf=ELF("./feedback_portal_patched",checksec=False)
+context.binary = elf=ELF("./feedback_portal",checksec=False)
 libc = ELF('libc.so.6',checksec=False)
 
 #p=process(elf.path)
